@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+
+    <h2>User Registration</h2>
+
+    <form>
+
+        <label for="ofc">Register to apply at:</label>
+        <input type="radio" name="office" id="ofc"> PSK Office
+        <input type="radio" name="office" id="ofc"> Passport Office
+        <br><br>
+
+        <label>Passport Office:</label>
+        <select>
+            <option>Select</option>
+            <option>Bangalore</option>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+        </select>
+        <br><br>
+
+        <label for="name">Given Name:</label>
+        <input type="text" placeholder="Enter name" required id="name"><br><br>
+
+        <label for="surname">Surname:</label>
+        <input type="text" required id="surname"><br><br>
+
+        <label for="dob">Date of Birth:</label>
+        <input type="date" required id="dob"><br><br>
+
+        <label>Email ID:</label>
+        <input type="email" required><br><br>
+
+        <label>Do you want Login ID same as Email?</label>
+        <input type="radio" name="login"> Yes
+        <input type="radio" name="login"> No
+        <br><br>
+
+        <label for="id">Login ID:</label>
+        <input type="text" required id="id"><br><br>
+
+        <label for="pass">Password:</label>
+        <input type="password" required id="pass""><br><br>
+
+        <label for="Cpass">Confirm Password:</label>
+        <input type="password" required id="Cpass"><br><br>
+
+        <label>Hint Question:</label>
+        <select>
+            <option>Select</option>
+            <option>Your pet name?</option>
+            <option>Your birth place?</option>
+        </select>
+        <br><br>
+
+        <label>Hint Answer:</label>
+        <input type="text"><br><br>
+
+        <label for="captha">Enter Captcha:</label>
+        <img src="Captha.jfif" alt="Captha" height="50" width="100">
+        <input type="text" placeholder="Enter characters" required id="captha"><br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
